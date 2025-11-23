@@ -109,3 +109,13 @@ input:invalid {
   cursor: pointer;
   margin-top: 10px;
 }
+
+.login {
+  margin-top: 20px;
+}
+
+.login a {
+  color: #596D48;
+  text-decoration: none;
+  font-weight: bold;
+}
