@@ -31,3 +31,9 @@ body {
 .odin-icon {
   height: 60px;
 }
+
+.logo-text {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 48px;
+  color: white;
+}
