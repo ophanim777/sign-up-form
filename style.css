@@ -98,3 +98,14 @@ input:focus {
 input:invalid {
   border-color: red;
 }
+
+.create-btn {
+  background: #596D48;
+  color: white;
+  padding: 12px 26px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
