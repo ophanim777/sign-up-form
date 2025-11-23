@@ -37,3 +37,12 @@ body {
   font-size: 48px;
   color: white;
 }
+
+.credit {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  font-size: 12px;
+  color: white;
+  opacity: 0.8;
+}
