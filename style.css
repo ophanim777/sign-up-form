@@ -4,3 +4,8 @@
   box-sizing: border-box;
   font-family: Arial, sans-serif;
 }
+
+body {
+  display: flex;
+  height: 100vh;
+}
