@@ -18,3 +18,12 @@ body {
   justify-content: center;
   align-items: center;
 }
+
+.logo-box {
+  background: rgba(0,0,0,0.5);
+  padding: 20px 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
