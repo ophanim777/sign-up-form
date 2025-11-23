@@ -88,3 +88,9 @@ input {
   border: 1px solid #E5E7EB;
   border-radius: 5px;
 }
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.4);
+  outline: none;
+}
