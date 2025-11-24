@@ -12,7 +12,7 @@ body {
 
 .sidebar {
   width: 40%;
-  background: url("https://https://unsplash.com/photos/golden-mountain-peaks-reflected-in-icy-lake-at-sunrise-xkAyjQNlHgE") center/cover no-repeat;
+  background: url("https://images.unsplash.com/photo-1763515164600-0d038744a869?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") center/cover no-repeat;
   position: relative;
   display: flex;
   justify-content: center;
